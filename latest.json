@@ -1,26 +1,26 @@
 {
  "app": "Geotool_XY",
- "version": "1.1.7",
- "ngay": "2026-11-23",
- "ghi_chu": "Bản 1.1.7: hộp Cập nhật không còn ẩn nút Kiểm tra cập nhật / Cập nhật ngay khi ghi chú phiên bản dài (cửa sổ tự cao theo nội dung); Thị giác đọc đúng toạ độ khi dấu phút bị nhận nhầm thành số 1.",
+ "version": "1.1.8",
+ "ngay": "2026-11-30",
+ "ghi_chu": "Bản 1.1.8: sửa lỗi GDAL và ODA đi kèm không chạy trên máy chưa cài Microsoft Visual C++ Redistributable (chuyển đổi định dạng GIS và mở file DWG bị hỏng trên máy đó). Từ bản này Geotool_XY có cả bản Linux, mọi bản vá ra cùng lúc cho Windows và Linux.",
  "patch": {
-  "url": "1.1.7/Geotool_XY_Patch_1.1.7.exe",
-  "size": 27016337,
-  "sha256": "0588e1cda857964b4b15085a8546b697835db385153a1a94e9bbc4a07044a944",
+  "url": "1.1.8/Geotool_XY_Patch_1.1.8.exe",
+  "size": 27563511,
+  "sha256": "b14552a5dc15d2e6db0235d634d02f4676f6542f5e10a7b39ef8c29a0d5e7f19",
   "tu_ban": [
-   "1.1.4",
    "1.1.5",
-   "1.1.6"
+   "1.1.6",
+   "1.1.7"
   ]
  },
  "full_user": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.7/Geotool_XY_Installer_User_1.1.7.exe",
-  "size": 322662263,
-  "sha256": "399738a696e24650104ae09a35dad4f6c4c870866a21257c7efaa5794309001c"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.8/Geotool_XY_Installer_User_1.1.8.exe",
+  "size": 323006209,
+  "sha256": "73466c76dfa1cdde99390de831747f7f20e776c6fdd42f4f677a1de290587127"
  },
  "full_admin": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.7/Geotool_XY_Installer_1.1.7.exe",
-  "size": 322662237,
-  "sha256": "152bc3957d8cb4f58a929605d6e67bb3be3bb706c4ca9f146be55b13ed275924"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.8/Geotool_XY_Installer_1.1.8.exe",
+  "size": 323006208,
+  "sha256": "0e5ce2aef5afe1e1447b1ea2ef292f301d996ad64d132b60103caa02512eafb4"
  }
 }
