@@ -1,26 +1,26 @@
 {
  "app": "Geotool_XY",
- "version": "1.1.8",
- "ngay": "2026-11-30",
- "ghi_chu": "Bản 1.1.8: sửa lỗi GDAL và ODA đi kèm không chạy trên máy chưa cài Microsoft Visual C++ Redistributable (chuyển đổi định dạng GIS và mở file DWG bị hỏng trên máy đó). Từ bản này Geotool_XY có cả bản Linux, mọi bản vá ra cùng lúc cho Windows và Linux.",
+ "version": "1.1.9",
+ "ngay": "2026-12-01",
+ "ghi_chu": "Bản 1.1.9: sửa lỗi báo “Không kiểm tra được cập nhật [WinError 32]” khi bấm Kiểm tra cập nhật lúc phần mềm đang tự tải bản mới; thêm Tìm (Ctrl+F) và Thay thế hàng loạt (Ctrl+H) như Notepad cho dữ liệu nhập tay hoặc mở từ file .txt (dữ liệu mở từ file khác được giữ nguyên để tránh sai lệch).",
  "patch": {
-  "url": "1.1.8/Geotool_XY_Patch_1.1.8.exe",
-  "size": 27563511,
-  "sha256": "b14552a5dc15d2e6db0235d634d02f4676f6542f5e10a7b39ef8c29a0d5e7f19",
+  "url": "1.1.9/Geotool_XY_Patch_1.1.9.exe",
+  "size": 27594934,
+  "sha256": "5633a3392f313f662ea50f4b8f8bd4918593e3b35b0e68e1389fc005d97b8f16",
   "tu_ban": [
-   "1.1.5",
    "1.1.6",
-   "1.1.7"
+   "1.1.7",
+   "1.1.8"
   ]
  },
  "full_user": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.8/Geotool_XY_Installer_User_1.1.8.exe",
-  "size": 323006209,
-  "sha256": "73466c76dfa1cdde99390de831747f7f20e776c6fdd42f4f677a1de290587127"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.9/Geotool_XY_Installer_User_1.1.9.exe",
+  "size": 323049192,
+  "sha256": "e8996415358473f87977d4cc28ee72c0e059ca2be64346c9ab3707cdf78363b8"
  },
  "full_admin": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.8/Geotool_XY_Installer_1.1.8.exe",
-  "size": 323006208,
-  "sha256": "0e5ce2aef5afe1e1447b1ea2ef292f301d996ad64d132b60103caa02512eafb4"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.9/Geotool_XY_Installer_1.1.9.exe",
+  "size": 323049191,
+  "sha256": "60c7aeccf9240d7a142078a97c7f15ee4fc215b96680c413d784d5125bf68773"
  }
 }
