@@ -1,22 +1,22 @@
 {
  "app": "Geotool_XY",
  "nen_tang": "linux",
- "version": "1.1.8",
- "ngay": "2026-11-30",
- "ghi_chu": "Bản Linux đầu tiên 1.1.8: đủ chức năng như bản Windows. Gói .deb / .rpm / .AppImage kèm sẵn mọi thư viện (GDAL, PROJ, Tesseract tiếng Việt, LibreDWG, ODA File Converter, phông chữ) — cài là chạy, không phải cài thêm gì. Chạy trên Ubuntu 20.04+, Debian 11+, Fedora 32+ và các bản tương đương.",
+ "version": "1.1.9",
+ "ngay": "2026-12-01",
+ "ghi_chu": "Bản 1.1.9: hiện đúng icon phần mềm trong danh sách ứng dụng và thanh dock trên GNOME (Debian 13, Ubuntu...) và KDE; thêm Tìm (Ctrl+F) và Thay thế hàng loạt (Ctrl+H) như Notepad cho dữ liệu nhập tay hoặc mở từ file .txt; sửa lỗi báo “Không kiểm tra được cập nhật” khi bấm Kiểm tra cập nhật lúc phần mềm đang tự tải bản mới.",
  "full_deb": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.8/geotool-xy_1.1.8_amd64.deb",
-  "size": 385167132,
-  "sha256": "6a09b64dc83e16bc56315369a56d319fd33837f902db91d8ac261dc2bba8ceba"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.9/geotool-xy_1.1.9_amd64.deb",
+  "size": 385260588,
+  "sha256": "be1e606d5179ad891a7f89a4cf91ce81b571479c89f419dfff617f1761c8b6d6"
  },
  "full_rpm": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.8/geotool-xy-1.1.8-1.x86_64.rpm",
-  "size": 376150148,
-  "sha256": "5acad9503437e87ed5b6b8fead5366e3165ac11c6e3e8b28acc7fea6fb731482"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.9/geotool-xy-1.1.9-1.x86_64.rpm",
+  "size": 376455020,
+  "sha256": "ca91d39cecb4d89450766c6a113cbd263824589f2090405f6f466be7a79ce4bf"
  },
  "full_appimage": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.8/Geotool_XY-1.1.8-x86_64.AppImage",
-  "size": 485448184,
-  "sha256": "86aa7db7d72cac603097ee87eb0bc6a1c2a77f63232a580b84ce76f9fae16fa9"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.9/Geotool_XY-1.1.9-x86_64.AppImage",
+  "size": 485513720,
+  "sha256": "e720d714bd03864c0ced82abb9d6d17718316d8771f801ef3900238a6059bc59"
  }
 }
