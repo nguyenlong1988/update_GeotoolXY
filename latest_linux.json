@@ -1,22 +1,22 @@
 {
  "app": "Geotool_XY",
  "nen_tang": "linux",
- "version": "1.1.9",
- "ngay": "2026-12-01",
- "ghi_chu": "Bản 1.1.9: hiện đúng icon phần mềm trong danh sách ứng dụng và thanh dock trên GNOME (Debian 13, Ubuntu...) và KDE; thêm Tìm (Ctrl+F) và Thay thế hàng loạt (Ctrl+H) như Notepad cho dữ liệu nhập tay hoặc mở từ file .txt; sửa lỗi báo “Không kiểm tra được cập nhật” khi bấm Kiểm tra cập nhật lúc phần mềm đang tự tải bản mới.",
+ "version": "1.1.10",
+ "ngay": "2026-12-02",
+ "ghi_chu": "Bản 1.1.10: cập nhật ổn định hơn — báo rõ khi chưa đồng ý cấp quyền (gói vẫn giữ, tự cài khi đóng phần mềm), báo kèm mã lỗi khi hệ thống không chạy được bộ cài; mã dùng chung với bản Windows.",
  "full_deb": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.9/geotool-xy_1.1.9_amd64.deb",
-  "size": 385260588,
-  "sha256": "be1e606d5179ad891a7f89a4cf91ce81b571479c89f419dfff617f1761c8b6d6"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.10/geotool-xy_1.1.10_amd64.deb",
+  "size": 385355612,
+  "sha256": "38d5239f22198a92178bbd2293d6f9c2fc497c8b8926a6524527e0733d93fc3c"
  },
  "full_rpm": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.9/geotool-xy-1.1.9-1.x86_64.rpm",
-  "size": 376455020,
-  "sha256": "ca91d39cecb4d89450766c6a113cbd263824589f2090405f6f466be7a79ce4bf"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.10/geotool-xy-1.1.10-1.x86_64.rpm",
+  "size": 376380948,
+  "sha256": "03ee6f792fadba2eb42c82285937ef4d950cd0ef2c497cadf661d6ddf95c7403"
  },
  "full_appimage": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.9/Geotool_XY-1.1.9-x86_64.AppImage",
-  "size": 485513720,
-  "sha256": "e720d714bd03864c0ced82abb9d6d17718316d8771f801ef3900238a6059bc59"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.10/Geotool_XY-1.1.10-x86_64.AppImage",
+  "size": 485534200,
+  "sha256": "09ff5fa8e2238c32d4a72bacfdf80a746cef463797ac2a492bcff0cb9a27bee3"
  }
 }
