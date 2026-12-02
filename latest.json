@@ -1,26 +1,26 @@
 {
  "app": "Geotool_XY",
- "version": "1.1.9",
- "ngay": "2026-12-01",
- "ghi_chu": "Bản 1.1.9: sửa lỗi báo “Không kiểm tra được cập nhật [WinError 32]” khi bấm Kiểm tra cập nhật lúc phần mềm đang tự tải bản mới; thêm Tìm (Ctrl+F) và Thay thế hàng loạt (Ctrl+H) như Notepad cho dữ liệu nhập tay hoặc mở từ file .txt (dữ liệu mở từ file khác được giữ nguyên để tránh sai lệch).",
+ "version": "1.1.10",
+ "ngay": "2026-12-02",
+ "ghi_chu": "Bản 1.1.10: sửa lỗi báo “Không cập nhật được: không được cấp quyền quản trị” — hộp hỏi quyền quản trị (UAC) của Windows nay luôn hiện lên phía trước, không bị che hay chìm dưới thanh tác vụ; nếu chọn “Không” thì chỉ nhắc nhẹ, bản cập nhật vẫn giữ và tự cài khi đóng phần mềm; lỗi thật được báo kèm mã lỗi.",
  "patch": {
-  "url": "1.1.9/Geotool_XY_Patch_1.1.9.exe",
-  "size": 27594934,
-  "sha256": "5633a3392f313f662ea50f4b8f8bd4918593e3b35b0e68e1389fc005d97b8f16",
+  "url": "1.1.10/Geotool_XY_Patch_1.1.10.exe",
+  "size": 27603162,
+  "sha256": "9b58eb6cc5121ce0f3f44fa7089da767415bb47ea9df41efcc41b9f302a0f11d",
   "tu_ban": [
-   "1.1.6",
    "1.1.7",
-   "1.1.8"
+   "1.1.8",
+   "1.1.9"
   ]
  },
  "full_user": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.9/Geotool_XY_Installer_User_1.1.9.exe",
-  "size": 323049192,
-  "sha256": "e8996415358473f87977d4cc28ee72c0e059ca2be64346c9ab3707cdf78363b8"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.10/Geotool_XY_Installer_User_1.1.10.exe",
+  "size": 323074442,
+  "sha256": "75c86cc6447204eea6c944e42f619b28ea5c276cad22e5400b5bd41da7506bce"
  },
  "full_admin": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.9/Geotool_XY_Installer_1.1.9.exe",
-  "size": 323049191,
-  "sha256": "60c7aeccf9240d7a142078a97c7f15ee4fc215b96680c413d784d5125bf68773"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.10/Geotool_XY_Installer_1.1.10.exe",
+  "size": 323074469,
+  "sha256": "c80e199471cccb2d45e9957bf415be5457819d53c25e7e7813cea561583c630f"
  }
 }
