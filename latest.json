@@ -1,26 +1,26 @@
 {
  "app": "Geotool_XY",
- "version": "1.1.10",
- "ngay": "2026-12-02",
- "ghi_chu": "Bản 1.1.10: sửa lỗi báo “Không cập nhật được: không được cấp quyền quản trị” — hộp hỏi quyền quản trị (UAC) của Windows nay luôn hiện lên phía trước, không bị che hay chìm dưới thanh tác vụ; nếu chọn “Không” thì chỉ nhắc nhẹ, bản cập nhật vẫn giữ và tự cài khi đóng phần mềm; lỗi thật được báo kèm mã lỗi.",
+ "version": "1.1.11",
+ "ngay": "2026-12-25",
+ "ghi_chu": "Bản 1.1.11:\n• Cập nhật: sửa lỗi tải xong bản mới mà không tự cài ở một số máy. Đang mở nhiều cửa sổ Geotool thì chờ đóng cửa sổ cuối mới cài. Nếu Windows hỏi quyền, hãy bấm \"Có\"; không thấy thì bấm biểu tượng khiên ở thanh tác vụ.\n• Thị giác: đọc đúng bảng ghi hai hệ tọa độ trong thông báo hàng hải, không còn sai các dòng giữa. Số không đọc được thì để trống ô và cảnh báo. Bấm X để dừng quét.\n• DGN sang DXF: hết vòng tròn có dấu cộng trong AutoCAD, chữ tiếng Việt của DGN V8 không còn bị cắt cụt.\n• Gộp file: chọn thẳng file .dgn, lưu ra DXF. KML/KMZ gộp vẽ đúng đường cong, không mất cung, vòng tròn, vùng tô.\n• Đầu ra WGS-84 dạng BL: DXF lưu từ bảng ghi bằng độ.\n• Linux: xuất được báo cáo và mở bằng trình duyệt. Báo cáo là file tạm, hãy in hoặc lưu PDF trước khi đóng phần mềm.\n• Hướng dẫn sử dụng được bổ sung và sửa lại.\nNên làm lại từ file gốc: DXF chuyển từ DGN, KML/KMZ gộp và bảng tọa độ quét bằng bản cũ.",
  "patch": {
-  "url": "1.1.10/Geotool_XY_Patch_1.1.10.exe",
-  "size": 27603162,
-  "sha256": "9b58eb6cc5121ce0f3f44fa7089da767415bb47ea9df41efcc41b9f302a0f11d",
+  "url": "1.1.11/Geotool_XY_Patch_1.1.11.exe",
+  "size": 28718258,
+  "sha256": "d2b16196bce02131788bb3d806381516ca39a334f6c8ca138637c735ee526757",
   "tu_ban": [
-   "1.1.7",
    "1.1.8",
-   "1.1.9"
+   "1.1.9",
+   "1.1.10"
   ]
  },
  "full_user": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.10/Geotool_XY_Installer_User_1.1.10.exe",
-  "size": 323074442,
-  "sha256": "75c86cc6447204eea6c944e42f619b28ea5c276cad22e5400b5bd41da7506bce"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.11/Geotool_XY_Installer_User_1.1.11.exe",
+  "size": 322412496,
+  "sha256": "1a85768023bcb52e46d8a6c4976d619d2b922235667f2b6f9de88566ba3d6918"
  },
  "full_admin": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.10/Geotool_XY_Installer_1.1.10.exe",
-  "size": 323074469,
-  "sha256": "c80e199471cccb2d45e9957bf415be5457819d53c25e7e7813cea561583c630f"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.11/Geotool_XY_Installer_1.1.11.exe",
+  "size": 322412083,
+  "sha256": "b335f1aa773cd8b37e2e313133dd073346de0bf38f29f81848a036b1a98d7e94"
  }
 }
