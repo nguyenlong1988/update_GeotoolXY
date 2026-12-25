@@ -2,7 +2,7 @@
  "app": "Geotool_XY",
  "version": "1.1.11",
  "ngay": "2026-12-25",
- "ghi_chu": "Bản 1.1.11:\n• Cập nhật: sửa lỗi tải xong bản mới mà không tự cài ở một số máy. Đang mở nhiều cửa sổ Geotool thì chờ đóng cửa sổ cuối mới cài. Nếu Windows hỏi quyền, hãy bấm \"Có\"; không thấy thì bấm biểu tượng khiên ở thanh tác vụ.\n• Thị giác: đọc đúng bảng ghi hai hệ tọa độ trong thông báo hàng hải, không còn sai các dòng giữa. Số không đọc được thì để trống ô và cảnh báo. Bấm X để dừng quét.\n• DGN sang DXF: hết vòng tròn có dấu cộng trong AutoCAD, chữ tiếng Việt của DGN V8 không còn bị cắt cụt.\n• Gộp file: chọn thẳng file .dgn, lưu ra DXF. KML/KMZ gộp vẽ đúng đường cong, không mất cung, vòng tròn, vùng tô.\n• Đầu ra WGS-84 dạng BL: DXF lưu từ bảng ghi bằng độ.\n• Linux: xuất được báo cáo và mở bằng trình duyệt. Báo cáo là file tạm, hãy in hoặc lưu PDF trước khi đóng phần mềm.\n• Hướng dẫn sử dụng được bổ sung và sửa lại.\nNên làm lại từ file gốc: DXF chuyển từ DGN, KML/KMZ gộp và bảng tọa độ quét bằng bản cũ.",
+ "ghi_chu": "Bản 1.1.11: sửa lỗi tải xong mà không tự cài; Thị giác đọc đúng bảng hai hệ tọa độ; DGN sang DXF hết vòng tròn có dấu cộng; gộp được file .dgn. Bấm \"Cập nhật ngay\", rồi chọn \"Có\" khi Windows hỏi quyền.",
  "patch": {
   "url": "1.1.11/Geotool_XY_Patch_1.1.11.exe",
   "size": 28718258,
