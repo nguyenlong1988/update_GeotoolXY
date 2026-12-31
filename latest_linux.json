@@ -1,22 +1,22 @@
 {
  "app": "Geotool_XY",
  "nen_tang": "linux",
- "version": "1.1.11",
- "ngay": "2026-12-25",
- "ghi_chu": "Bản 1.1.11:\n• Cập nhật: sửa lỗi tải xong bản mới mà không tự cài ở một số máy. Đang mở nhiều cửa sổ Geotool thì chờ đóng cửa sổ cuối mới cài. Nếu Windows hỏi quyền, hãy bấm \"Có\"; không thấy thì bấm biểu tượng khiên ở thanh tác vụ.\n• Thị giác: đọc đúng bảng ghi hai hệ tọa độ trong thông báo hàng hải, không còn sai các dòng giữa. Số không đọc được thì để trống ô và cảnh báo. Bấm X để dừng quét.\n• DGN sang DXF: hết vòng tròn có dấu cộng trong AutoCAD, chữ tiếng Việt của DGN V8 không còn bị cắt cụt.\n• Gộp file: chọn thẳng file .dgn, lưu ra DXF. KML/KMZ gộp vẽ đúng đường cong, không mất cung, vòng tròn, vùng tô.\n• Đầu ra WGS-84 dạng BL: DXF lưu từ bảng ghi bằng độ.\n• Linux: xuất được báo cáo và mở bằng trình duyệt. Báo cáo là file tạm, hãy in hoặc lưu PDF trước khi đóng phần mềm.\n• Hướng dẫn sử dụng được bổ sung và sửa lại.\nNên làm lại từ file gốc: DXF chuyển từ DGN, KML/KMZ gộp và bảng tọa độ quét bằng bản cũ.",
+ "version": "1.1.12",
+ "ngay": "2026-12-31",
+ "ghi_chu": "Bản 1.1.12: sửa các lỗi khiến máy không tự lên bản mới; hộp Cập nhật hiện tiến trình tải. Người dùng AppImage 1.1.8 tới 1.1.11 phải tự tải bản mới một lần tại github.com/nguyenlong1988/update_GeotoolXY/releases; từ 1.1.12 tự cập nhật được.",
  "full_deb": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.11/geotool-xy_1.1.11_amd64.deb",
-  "size": 385369180,
-  "sha256": "88a2e11cb72d5ab416f34e02e1da333165fb8493aaf359e98e79fd72820cf3cc"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.12/geotool-xy_1.1.12_amd64.deb",
+  "size": 385382600,
+  "sha256": "402d72f1b5a385628d074532f36a1d7bbb3402ee76abf81a85c91afa5e80445a"
  },
  "full_rpm": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.11/geotool-xy-1.1.11-1.x86_64.rpm",
-  "size": 377075468,
-  "sha256": "fd86123bcd5281072984e6e6c56438bb1a6f91fcc40a84bfa13fb9c4c5d9efba"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.12/geotool-xy-1.1.12-1.x86_64.rpm",
+  "size": 376999232,
+  "sha256": "3966d3de81eda8b6d90188d74c2418c24d3fd958ecfde35fbbd04019788bc203"
  },
  "full_appimage": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.11/Geotool_XY-1.1.11-x86_64.AppImage",
-  "size": 486074872,
-  "sha256": "c4fe59cd90a292e18803a6c0cec7abc6604622d46452ef288afb8b42077183aa"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/linux-v1.1.12/Geotool_XY-1.1.12-x86_64.AppImage",
+  "size": 486103544,
+  "sha256": "59fb1937ee4dba450704cadee1f28d55122efe91056b3d40474aca7e2390b2fa"
  }
 }
