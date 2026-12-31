@@ -1,26 +1,26 @@
 {
  "app": "Geotool_XY",
- "version": "1.1.11",
- "ngay": "2026-12-25",
- "ghi_chu": "Bản 1.1.11: sửa lỗi tải xong mà không tự cài; Thị giác đọc đúng bảng hai hệ tọa độ; DGN sang DXF hết vòng tròn có dấu cộng; gộp được file .dgn. Bấm \"Cập nhật ngay\", rồi chọn \"Có\" khi Windows hỏi quyền.",
+ "version": "1.1.12",
+ "ngay": "2026-12-31",
+ "ghi_chu": "Bản 1.1.12: sửa các lỗi khiến máy không tự lên bản mới; từ bản sau, tải xong sẽ hiện hộp \"Có bản mới\"; hộp Cập nhật hiện tiến trình tải. Bấm \"Cập nhật ngay\", rồi chọn \"Có\" khi Windows hỏi quyền.",
  "patch": {
-  "url": "1.1.11/Geotool_XY_Patch_1.1.11.exe",
-  "size": 28718258,
-  "sha256": "d2b16196bce02131788bb3d806381516ca39a334f6c8ca138637c735ee526757",
+  "url": "1.1.12/Geotool_XY_Patch_1.1.12.exe",
+  "size": 28736310,
+  "sha256": "e0d34d5d9da6da76995d132b3bcf0324d96ac4c854dc1c1d971980c88ab8367c",
   "tu_ban": [
-   "1.1.8",
    "1.1.9",
-   "1.1.10"
+   "1.1.10",
+   "1.1.11"
   ]
  },
  "full_user": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.11/Geotool_XY_Installer_User_1.1.11.exe",
-  "size": 322412496,
-  "sha256": "1a85768023bcb52e46d8a6c4976d619d2b922235667f2b6f9de88566ba3d6918"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.12/Geotool_XY_Installer_User_1.1.12.exe",
+  "size": 322413675,
+  "sha256": "a58776eea662623a4c372e3927e2a4f51604212eba07b93d54fc18a04cfdd99d"
  },
  "full_admin": {
-  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.11/Geotool_XY_Installer_1.1.11.exe",
-  "size": 322412083,
-  "sha256": "b335f1aa773cd8b37e2e313133dd073346de0bf38f29f81848a036b1a98d7e94"
+  "url": "https://github.com/nguyenlong1988/update_GeotoolXY/releases/download/v1.1.12/Geotool_XY_Installer_1.1.12.exe",
+  "size": 322413262,
+  "sha256": "d21795009126c0ba36a696c39f810c25506eaf4c4cb91b49c40feba75cc19241"
  }
 }
